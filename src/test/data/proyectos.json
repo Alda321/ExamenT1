@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Sistema de Gestión de Tareas",
+    "descripcion": "Plataforma para controlar tareas de equipos",
+    "fechaInicio": "2025-01-15",
+    "fechaFin": "2025-04-15",
+    "usuarioId": 1,
+    "activo": true
+  },
+  {
+    "nombre": "Aplicación de Monitoreo",
+    "descripcion": "Proyecto para supervisar procesos internos",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-05-30",
+    "usuarioId": 2,
+    "activo": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "titulo": "Diseñar interfaz principal",
+    "descripcion": "Crear el diseño UI del sistema",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1,
+    "activo": true
+  },
+  {
+    "titulo": "Configurar base de datos",
+    "descripcion": "Crear las tablas y relaciones necesarias",
+    "estado": "EN_PROCESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2,
+    "activo": true
+  }
+]
